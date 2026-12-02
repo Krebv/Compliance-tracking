@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:25:19.070Z",
+  "updatedAt": "2026-12-02T19:27:50.121Z",
   "model": "gemini-2.5-flash",
   "warning": "AI-assisted monitoring. Verify against official legislation before product approval, export, label declaration, or customer compliance confirmation.",
   "rules": [
@@ -279,13 +279,13 @@
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/regulatory-standards-frameworks-guidelines/food-safety-regulatory-limits/regulatory-limits-for-food-additives",
       "status": "ok",
-      "characters": 0
+      "characters": 14937
     },
     {
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/regulatory-standards-frameworks-guidelines/food-safety-regulatory-limits/regulatory-limits-for-contaminants-in-food",
       "status": "ok",
-      "characters": 0
+      "characters": 13376
     },
     {
       "country": "Singapore",
@@ -297,13 +297,13 @@
       "country": "Codex",
       "url": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/dbs/gsfa/en/",
       "status": "ok",
-      "characters": 6791
+      "characters": 6793
     },
     {
       "country": "Codex",
       "url": "https://www.fao.org/fao-who-codexalimentarius/thematic-areas/contaminants/en/",
       "status": "ok",
-      "characters": 6791
+      "characters": 6793
     },
     {
       "country": "European Union",
@@ -350,8 +350,8 @@
     {
       "country": "Japan",
       "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3687/en",
-      "status": "error",
-      "error": "403 Forbidden"
+      "status": "ok",
+      "characters": 111719
     },
     {
       "country": "India",
@@ -381,7 +381,7 @@
       "country": "GCC",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 13874
+      "characters": 13926
     },
     {
       "country": "GCC",
@@ -393,7 +393,7 @@
       "country": "Middle East",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 13874
+      "characters": 13926
     },
     {
       "country": "United States",
@@ -435,13 +435,13 @@
       "country": "Indonesia",
       "url": "https://www.pom.go.id/",
       "status": "ok",
-      "characters": 7757
+      "characters": 7759
     },
     {
       "country": "Indonesia",
       "url": "https://jdih.pom.go.id/",
-      "status": "error",
-      "error": "502 Bad Gateway"
+      "status": "ok",
+      "characters": 6042
     },
     {
       "country": "Iran",
@@ -465,7 +465,7 @@
       "country": "Taiwan",
       "url": "https://www.mohw.gov.tw/",
       "status": "ok",
-      "characters": 2942
+      "characters": 2969
     },
     {
       "country": "Philippines",
@@ -495,7 +495,7 @@
       "country": "Vietnam",
       "url": "https://vanban.chinhphu.vn/",
       "status": "ok",
-      "characters": 37123
+      "characters": 37155
     }
   ]
 }
