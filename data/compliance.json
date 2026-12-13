@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:12:46.289Z",
+  "updatedAt": "2026-12-13T11:01:27.361Z",
   "model": "gemini-2.5-flash",
   "warning": "AI-assisted monitoring. Verify against official legislation before product approval, export, label declaration, or customer compliance confirmation.",
   "rules": [
@@ -314,8 +314,8 @@
     {
       "country": "European Union",
       "url": "https://food.ec.europa.eu/food-safety/biological-safety/food-hygiene/microbiological-criteria_en",
-      "status": "error",
-      "error": "429 Too Many Requests"
+      "status": "ok",
+      "characters": 10616
     },
     {
       "country": "Malaysia",
@@ -381,7 +381,7 @@
       "country": "GCC",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14021
+      "characters": 14188
     },
     {
       "country": "GCC",
@@ -393,7 +393,7 @@
       "country": "Middle East",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14021
+      "characters": 14188
     },
     {
       "country": "United States",
@@ -440,8 +440,8 @@
     {
       "country": "Indonesia",
       "url": "https://jdih.pom.go.id/",
-      "status": "error",
-      "error": "502 Bad Gateway"
+      "status": "ok",
+      "characters": 6099
     },
     {
       "country": "Iran",
