@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:43:39.822Z",
+  "updatedAt": "2026-12-17T04:05:19.515Z",
   "model": "gemini-2.5-flash",
   "warning": "AI-assisted monitoring. Verify against official legislation before product approval, export, label declaration, or customer compliance confirmation.",
   "rules": [
@@ -279,13 +279,13 @@
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/regulatory-standards-frameworks-guidelines/food-safety-regulatory-limits/regulatory-limits-for-food-additives",
       "status": "ok",
-      "characters": 0
+      "characters": 15005
     },
     {
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/regulatory-standards-frameworks-guidelines/food-safety-regulatory-limits/regulatory-limits-for-contaminants-in-food",
       "status": "ok",
-      "characters": 0
+      "characters": 13444
     },
     {
       "country": "Singapore",
@@ -320,8 +320,8 @@
     {
       "country": "Malaysia",
       "url": "https://hq.moh.gov.my/fsq/xs/dl.php?filename=Food+Regulation+1985+Update+291024+%28PUA+209_2020%29.pdf",
-      "status": "ok",
-      "characters": 1752597
+      "status": "error",
+      "error": "fetch failed"
     },
     {
       "country": "Thailand",
@@ -332,14 +332,14 @@
     {
       "country": "South Korea",
       "url": "https://www.mfds.go.kr/eng/brd/m_15/list.do",
-      "status": "ok",
-      "characters": 8293
+      "status": "error",
+      "error": "fetch failed"
     },
     {
       "country": "South Korea",
       "url": "https://www.mfds.go.kr/files/upload/eng/Article_2._Common_Standards___Specification_for_General_Foods.pdf",
-      "status": "ok",
-      "characters": 351036
+      "status": "error",
+      "error": "fetch failed"
     },
     {
       "country": "Japan",
@@ -350,8 +350,8 @@
     {
       "country": "Japan",
       "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3687/en",
-      "status": "error",
-      "error": "403 Forbidden"
+      "status": "ok",
+      "characters": 226
     },
     {
       "country": "India",
@@ -381,7 +381,7 @@
       "country": "GCC",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14031
+      "characters": 13806
     },
     {
       "country": "GCC",
@@ -393,7 +393,7 @@
       "country": "Middle East",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14031
+      "characters": 13806
     },
     {
       "country": "United States",
@@ -423,13 +423,13 @@
       "country": "China",
       "url": "https://www.nhc.gov.cn/",
       "status": "error",
-      "error": "fetch failed"
+      "error": "412 Precondition Failed"
     },
     {
       "country": "China",
       "url": "https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Standard+for+Food+Additive+Use+-+GB2760-2015_Beijing_China+-+Peoples+Republic+of_4-28-2015.pdf",
-      "status": "ok",
-      "characters": 2213521
+      "status": "error",
+      "error": "fetch failed"
     },
     {
       "country": "Indonesia",
@@ -465,7 +465,7 @@
       "country": "Taiwan",
       "url": "https://www.mohw.gov.tw/",
       "status": "ok",
-      "characters": 2837
+      "characters": 2818
     },
     {
       "country": "Philippines",
@@ -495,7 +495,7 @@
       "country": "Vietnam",
       "url": "https://vanban.chinhphu.vn/",
       "status": "ok",
-      "characters": 36121
+      "characters": 36127
     }
   ]
 }
