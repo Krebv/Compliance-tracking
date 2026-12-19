@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:29:39.011Z",
+  "updatedAt": "2026-12-19T03:21:35.928Z",
   "model": "gemini-2.5-flash",
   "warning": "AI-assisted monitoring. Verify against official legislation before product approval, export, label declaration, or customer compliance confirmation.",
   "rules": [
@@ -320,14 +320,14 @@
     {
       "country": "Malaysia",
       "url": "https://hq.moh.gov.my/fsq/xs/dl.php?filename=Food+Regulation+1985+Update+291024+%28PUA+209_2020%29.pdf",
-      "status": "error",
-      "error": "fetch failed"
+      "status": "ok",
+      "characters": 1752597
     },
     {
       "country": "Thailand",
       "url": "https://food.fda.moph.go.th/",
       "status": "ok",
-      "characters": 10362
+      "characters": 10023
     },
     {
       "country": "South Korea",
@@ -381,7 +381,7 @@
       "country": "GCC",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 13863
+      "characters": 14063
     },
     {
       "country": "GCC",
@@ -393,7 +393,7 @@
       "country": "Middle East",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14130
+      "characters": 14063
     },
     {
       "country": "United States",
@@ -423,7 +423,7 @@
       "country": "China",
       "url": "https://www.nhc.gov.cn/",
       "status": "error",
-      "error": "412 Precondition Failed"
+      "error": "fetch failed"
     },
     {
       "country": "China",
@@ -435,13 +435,13 @@
       "country": "Indonesia",
       "url": "https://www.pom.go.id/",
       "status": "ok",
-      "characters": 7762
+      "characters": 7771
     },
     {
       "country": "Indonesia",
       "url": "https://jdih.pom.go.id/",
-      "status": "error",
-      "error": "504 Gateway Time-out"
+      "status": "ok",
+      "characters": 6099
     },
     {
       "country": "Iran",
@@ -465,7 +465,7 @@
       "country": "Taiwan",
       "url": "https://www.mohw.gov.tw/",
       "status": "ok",
-      "characters": 2844
+      "characters": 2909
     },
     {
       "country": "Philippines",
@@ -495,7 +495,7 @@
       "country": "Vietnam",
       "url": "https://vanban.chinhphu.vn/",
       "status": "ok",
-      "characters": 35981
+      "characters": 36124
     }
   ]
 }
