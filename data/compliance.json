@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:04:54.855Z",
+  "updatedAt": "2026-12-29T05:27:23.242Z",
   "model": "gemini-2.5-flash",
   "warning": "AI-assisted monitoring. Verify against official legislation before product approval, export, label declaration, or customer compliance confirmation.",
   "rules": [
@@ -314,8 +314,8 @@
     {
       "country": "European Union",
       "url": "https://food.ec.europa.eu/food-safety/biological-safety/food-hygiene/microbiological-criteria_en",
-      "status": "error",
-      "error": "429 Too Many Requests"
+      "status": "ok",
+      "characters": 10616
     },
     {
       "country": "Malaysia",
@@ -327,19 +327,19 @@
       "country": "Thailand",
       "url": "https://food.fda.moph.go.th/",
       "status": "ok",
-      "characters": 10057
+      "characters": 10078
     },
     {
       "country": "South Korea",
       "url": "https://www.mfds.go.kr/eng/brd/m_15/list.do",
-      "status": "error",
-      "error": "fetch failed"
+      "status": "ok",
+      "characters": 8293
     },
     {
       "country": "South Korea",
       "url": "https://www.mfds.go.kr/files/upload/eng/Article_2._Common_Standards___Specification_for_General_Foods.pdf",
-      "status": "error",
-      "error": "fetch failed"
+      "status": "ok",
+      "characters": 351036
     },
     {
       "country": "Japan",
@@ -381,31 +381,31 @@
       "country": "GCC",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14038
+      "characters": 14184
     },
     {
       "country": "GCC",
       "url": "https://www.gso.org.sa/store/standards/GSO:693280/GSO1016:2015?lang=en",
       "status": "ok",
-      "characters": 2794
+      "characters": 2776
     },
     {
       "country": "Middle East",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14038
+      "characters": 14184
     },
     {
       "country": "United States",
       "url": "https://www.fda.gov/food/food-ingredients-packaging/food-additive-listings",
       "status": "ok",
-      "characters": 3661
+      "characters": 3379
     },
     {
       "country": "United States",
       "url": "https://www.fda.gov/food/food-additives-petitions/substances-added-food-formerly-eafus",
       "status": "ok",
-      "characters": 4509
+      "characters": 4227
     },
     {
       "country": "United States",
@@ -435,7 +435,7 @@
       "country": "Indonesia",
       "url": "https://www.pom.go.id/",
       "status": "ok",
-      "characters": 7768
+      "characters": 7737
     },
     {
       "country": "Indonesia",
@@ -458,14 +458,14 @@
     {
       "country": "Taiwan",
       "url": "https://www.fda.gov.tw/eng/lawContent.aspx?cid=16&id=3407",
-      "status": "ok",
-      "characters": 4741
+      "status": "error",
+      "error": "fetch failed"
     },
     {
       "country": "Taiwan",
       "url": "https://www.mohw.gov.tw/",
       "status": "ok",
-      "characters": 2989
+      "characters": 2952
     },
     {
       "country": "Philippines",
@@ -495,7 +495,7 @@
       "country": "Vietnam",
       "url": "https://vanban.chinhphu.vn/",
       "status": "ok",
-      "characters": 35247
+      "characters": 34859
     }
   ]
 }
