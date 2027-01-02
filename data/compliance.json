@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:50:39.495Z",
+  "updatedAt": "2027-01-02T04:18:22.167Z",
   "model": "gemini-2.5-flash",
   "warning": "AI-assisted monitoring. Verify against official legislation before product approval, export, label declaration, or customer compliance confirmation.",
   "rules": [
@@ -321,7 +321,7 @@
       "country": "Malaysia",
       "url": "https://hq.moh.gov.my/fsq/xs/dl.php?filename=Food+Regulation+1985+Update+291024+%28PUA+209_2020%29.pdf",
       "status": "ok",
-      "characters": 80
+      "characters": 1752597
     },
     {
       "country": "Thailand",
@@ -332,14 +332,14 @@
     {
       "country": "South Korea",
       "url": "https://www.mfds.go.kr/eng/brd/m_15/list.do",
-      "status": "error",
-      "error": "fetch failed"
+      "status": "ok",
+      "characters": 8293
     },
     {
       "country": "South Korea",
       "url": "https://www.mfds.go.kr/files/upload/eng/Article_2._Common_Standards___Specification_for_General_Foods.pdf",
-      "status": "error",
-      "error": "fetch failed"
+      "status": "ok",
+      "characters": 351036
     },
     {
       "country": "Japan",
@@ -381,7 +381,7 @@
       "country": "GCC",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14042
+      "characters": 13976
     },
     {
       "country": "GCC",
@@ -393,7 +393,7 @@
       "country": "Middle East",
       "url": "https://www.gso.org.sa/store/",
       "status": "ok",
-      "characters": 14042
+      "characters": 13976
     },
     {
       "country": "United States",
@@ -465,7 +465,7 @@
       "country": "Taiwan",
       "url": "https://www.mohw.gov.tw/",
       "status": "ok",
-      "characters": 2882
+      "characters": 2863
     },
     {
       "country": "Philippines",
